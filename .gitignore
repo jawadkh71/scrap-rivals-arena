@@ -1,0 +1,11 @@
+.env
+.env.*
+*.log
+*.rbxl
+*.rbxlx
+*.zip
+*.exe
+*.key
+*.pem
+.DS_Store
+Desktop.ini
